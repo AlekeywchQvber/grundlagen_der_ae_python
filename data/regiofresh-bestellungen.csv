@@ -1,0 +1,91 @@
+ID,Produkt,Jahr,Kategorie,Bundesland,Anzahl
+1,Bio-Äpfel,2022,Obst,Bayern,238
+2,Bio-Äpfel,2022,Obst,Baden-Württemberg,187
+3,Bio-Äpfel,2022,Obst,Nordrhein-Westfalen,156
+4,Bio-Äpfel,2023,Obst,Bayern,245
+5,Bio-Äpfel,2023,Obst,Baden-Württemberg,195
+6,Bio-Äpfel,2023,Obst,Nordrhein-Westfalen,162
+7,Bio-Äpfel,2024,Obst,Bayern,278
+8,Bio-Äpfel,2024,Obst,Baden-Württemberg,213
+9,Bio-Äpfel,2024,Obst,Nordrhein-Westfalen,179
+10,Bergkäse,2022,Milchprodukte,Bayern,312
+11,Bergkäse,2022,Milchprodukte,Baden-Württemberg,145
+12,Bergkäse,2022,Milchprodukte,Nordrhein-Westfalen,98
+13,Bergkäse,2023,Milchprodukte,Bayern,327
+14,Bergkäse,2023,Milchprodukte,Baden-Württemberg,152
+15,Bergkäse,2023,Milchprodukte,Nordrhein-Westfalen,107
+16,Bergkäse,2024,Milchprodukte,Bayern,342
+17,Bergkäse,2024,Milchprodukte,Baden-Württemberg,164
+18,Bergkäse,2024,Milchprodukte,Nordrhein-Westfalen,118
+19,Freilandeier,2022,Eier,Bayern,175
+20,Freilandeier,2022,Eier,Baden-Württemberg,168
+21,Freilandeier,2022,Eier,Nordrhein-Westfalen,223
+22,Freilandeier,2023,Eier,Bayern,193
+23,Freilandeier,2023,Eier,Baden-Württemberg,177
+24,Freilandeier,2023,Eier,Nordrhein-Westfalen,245
+25,Freilandeier,2024,Eier,Bayern,208
+26,Freilandeier,2024,Eier,Baden-Württemberg,189
+27,Freilandeier,2024,Eier,Nordrhein-Westfalen,267
+28,Bio-Tomaten,2022,Gemüse,Bayern,145
+29,Bio-Tomaten,2022,Gemüse,Baden-Württemberg,189
+30,Bio-Tomaten,2022,Gemüse,Nordrhein-Westfalen,201
+31,Bio-Tomaten,2023,Gemüse,Bayern,156
+32,Bio-Tomaten,2023,Gemüse,Baden-Württemberg,198
+33,Bio-Tomaten,2023,Gemüse,Nordrhein-Westfalen,224
+34,Bio-Tomaten,2024,Gemüse,Bayern,168
+35,Bio-Tomaten,2024,Gemüse,Baden-Württemberg,214
+36,Bio-Tomaten,2024,Gemüse,Nordrhein-Westfalen,247
+37,Holzofenbrot,2022,Backwaren,Bayern,267
+38,Holzofenbrot,2022,Backwaren,Baden-Württemberg,209
+39,Holzofenbrot,2022,Backwaren,Nordrhein-Westfalen,167
+40,Holzofenbrot,2023,Backwaren,Bayern,284
+41,Holzofenbrot,2023,Backwaren,Baden-Württemberg,223
+42,Holzofenbrot,2023,Backwaren,Nordrhein-Westfalen,178
+43,Holzofenbrot,2024,Backwaren,Bayern,298
+44,Holzofenbrot,2024,Backwaren,Baden-Württemberg,241
+45,Holzofenbrot,2024,Backwaren,Nordrhein-Westfalen,193
+46,Honig,2022,Süßwaren,Bayern,134
+47,Honig,2022,Süßwaren,Baden-Württemberg,142
+48,Honig,2022,Süßwaren,Nordrhein-Westfalen,123
+49,Honig,2023,Süßwaren,Bayern,147
+50,Honig,2023,Süßwaren,Baden-Württemberg,156
+51,Honig,2023,Süßwaren,Nordrhein-Westfalen,135
+52,Honig,2024,Süßwaren,Bayern,159
+53,Honig,2024,Süßwaren,Baden-Württemberg,172
+54,Honig,2024,Süßwaren,Nordrhein-Westfalen,149
+55,Bio-Karotten,2022,Gemüse,Bayern,187
+56,Bio-Karotten,2022,Gemüse,Baden-Württemberg,165
+57,Bio-Karotten,2022,Gemüse,Nordrhein-Westfalen,183
+58,Bio-Karotten,2023,Gemüse,Bayern,201
+59,Bio-Karotten,2023,Gemüse,Baden-Württemberg,174
+60,Bio-Karotten,2023,Gemüse,Nordrhein-Westfalen,198
+61,Bio-Karotten,2024,Gemüse,Bayern,217
+62,Bio-Karotten,2024,Gemüse,Baden-Württemberg,188
+63,Bio-Karotten,2024,Gemüse,Nordrhein-Westfalen,213
+64,Schwarzwälder Schinken,2022,Fleischwaren,Bayern,112
+65,Schwarzwälder Schinken,2022,Fleischwaren,Baden-Württemberg,287
+66,Schwarzwälder Schinken,2022,Fleischwaren,Nordrhein-Westfalen,134
+67,Schwarzwälder Schinken,2023,Fleischwaren,Bayern,124
+68,Schwarzwälder Schinken,2023,Fleischwaren,Baden-Württemberg,305
+69,Schwarzwälder Schinken,2023,Fleischwaren,Nordrhein-Westfalen,146
+70,Schwarzwälder Schinken,2024,Fleischwaren,Bayern,138
+71,Schwarzwälder Schinken,2024,Fleischwaren,Baden-Württemberg,328
+72,Schwarzwälder Schinken,2024,Fleischwaren,Nordrhein-Westfalen,159
+73,Bodenseewein,2022,Getränke,Bayern,145
+74,Bodenseewein,2022,Getränke,Baden-Württemberg,278
+75,Bodenseewein,2022,Getränke,Nordrhein-Westfalen,167
+76,Bodenseewein,2023,Getränke,Bayern,156
+77,Bodenseewein,2023,Getränke,Baden-Württemberg,293
+78,Bodenseewein,2023,Getränke,Nordrhein-Westfalen,179
+79,Bodenseewein,2024,Getränke,Bayern,173
+80,Bodenseewein,2024,Getränke,Baden-Württemberg,312
+81,Bodenseewein,2024,Getränke,Nordrhein-Westfalen,193
+82,Bio-Milch,2022,Milchprodukte,Bayern,267
+83,Bio-Milch,2022,Milchprodukte,Baden-Württemberg,243
+84,Bio-Milch,2022,Milchprodukte,Nordrhein-Westfalen,289
+85,Bio-Milch,2023,Milchprodukte,Bayern,285
+86,Bio-Milch,2023,Milchprodukte,Baden-Württemberg,258
+87,Bio-Milch,2023,Milchprodukte,Nordrhein-Westfalen,304
+88,Bio-Milch,2024,Milchprodukte,Bayern,304
+89,Bio-Milch,2024,Milchprodukte,Baden-Württemberg,276
+90,Bio-Milch,2024,Milchprodukte,Nordrhein-Westfalen,321

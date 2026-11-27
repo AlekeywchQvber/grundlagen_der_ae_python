@@ -29,7 +29,6 @@ def berechnung():
     # Schritt 1: Host-Bits ermitteln
     host_bits = ip_gesamt_bits - cidr_prefix
 
-
     # TODO 1: Berechnet die Gesamtzahl der IP-Adressen (Potenzoperator ** nutzen)
     # gesamt_ips = ...
     gesamt_ips = 2 ** host_bits

@@ -88,22 +88,22 @@ for pkt in incoming_packets:
         reason = "Default-Deny"
     # TODO 5: Zähler aktualisieren und Zeile ausgeben
     # Beispiel-Ausgabe: [DROP] 185.220.101.5 -> Port 80/TCP (Grund: Blacklist)
-    accepted_count += 1 * (action == "ACCEPT")
-    dropped_count += 1 * (action == "DROP")
+    accepted_count += action == "ACCEPT"
+    dropped_count += action == "DROP"
     print(f"[{action}] {src} -> Port {port}/{proto} (Grund: {reason})")
     pass
 
 
 # TODO 6: Abschluss-Statistik ausgeben (inkl. Prozentberechnung & Alarm bei > 40% Drops)
-prozent = (dropped_count - accepted_count) / dropped_count * 100
+prozent = dropped_count / (dropped_count + accepted_count)
 
 print("╔═══════════STATISTIK════════════╗")
 print(f"╠ Akzeptiert: {accepted_count}")
 print(f"╠ Abgelehnt: {dropped_count}")
-print(f"╠ Prozent: {prozent} %")
+print(f"╠ Prozent: {prozent*100} %")
 
-if (prozent >= 50):
-    print(f"╠ ⚠️⚠️⚠️ DROP-SATZ ÜBER 50% ⚠️⚠️⚠️")
+if (prozent >= 0.4):
+    print(f"╠ ⚠️⚠️⚠️ DROP-SATZ ÜBER 40% ⚠️⚠️⚠️")
     print("╚════════════════════════════════╝")
     print("ACHTUNG: Möglicher Portscan / Angriff erkannt!")
 else:

@@ -1,0 +1,4 @@
+[HEALTHY] nginx (Neustarts: 0)
+[DEGRADED] postgresql (Neustarts: 3)
+[CRITICAL] redis (Neustarts: 5)
+[HEALTHY] docker (Neustarts: 0)
